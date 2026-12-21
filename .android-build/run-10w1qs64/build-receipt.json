@@ -1,0 +1,9 @@
+{
+  "apk": "C:\\Users\\andre\\Documents\\kimi\\tasks\\2026-12-21\\16-27-48-ac8705af\\Lab12Collections\\.android-build\\run-10w1qs64\\app-debug.apk",
+  "source_apk": "C:\\Users\\andre\\Documents\\kimi\\tasks\\2026-12-21\\16-27-48-ac8705af\\Lab12Collections\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
+  "package": "com.example.lab12",
+  "task": ":app:assembleDebug",
+  "build_log": "C:\\Users\\andre\\Documents\\kimi\\tasks\\2026-12-21\\16-27-48-ac8705af\\Lab12Collections\\.android-build\\run-10w1qs64\\build.log",
+  "sha256": "2e122cfe37772bcbc70ea4a981b1fc4d8c7140b42f5fab7555e3d20175259ed4",
+  "rendering": "unverified"
+}
